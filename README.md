@@ -5,6 +5,7 @@ A simple and efficient Hotel Booking System developed in Java, demonstrating cor
 This system allows users to manage hotel room bookings, including viewing available rooms, making reservations, canceling bookings, and managing room data. It supports multiple room types (Single, Double, Suite) and dynamically assigns available rooms based on user selection.
 The project is designed for learning and showcases clean code structure using separate classes for better modularity and maintainability.
 ✔ Features
+
 ✅ View available rooms
 
 ✅ Book rooms by type
@@ -28,13 +29,20 @@ Method design
 Basic data structures (ArrayList)
 User input handling (Scanner)
 ✔ Project Structure
-Hotel-Booking-System/
+Hotel-Booking-System
+
  Main.java        # Entry point (menu system)
+ 
  Hotel.java       # Core system logic
+ 
  Room.java        # Room details
+ 
  Customer.java    # Customer data
+ 
  Booking.java     # Booking operations
+ 
  README.md        # Project documentation
+ 
 ✔ How to Run
 Clone the repository:
 git clone https://github.com/Getshlem/Hotel-Booking-System.git
