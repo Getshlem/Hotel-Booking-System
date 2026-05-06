@@ -6,12 +6,20 @@ This system allows users to manage hotel room bookings, including viewing availa
 The project is designed for learning and showcases clean code structure using separate classes for better modularity and maintainability.
 ✔ Features
 ✅ View available rooms
+
 ✅ Book rooms by type
+
 ✅ Cancel bookings
+
 ✅ Add and remove rooms
+
 ✅ Automatic room allocation
+
+
 ✅ Booking cost calculation
+
 ✅ Menu-driven user interface
+
 ✔ Concepts Used
 Object-Oriented Programming (OOP)
 Encapsulation
@@ -29,7 +37,7 @@ Hotel-Booking-System/
  README.md        # Project documentation
 ✔ How to Run
 Clone the repository:
-git clone https://github.com/your-username/hotel-booking-system.git
+git clone https://github.com/Getshlem/Hotel-Booking-System.git
 Navigate to the project folder:
 cd hotel-booking-system
 Compile the program:
